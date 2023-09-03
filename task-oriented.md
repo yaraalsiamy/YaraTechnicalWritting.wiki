@@ -7,7 +7,7 @@
 | 1 | the main screen
 | 2 | clear the display 
 | 3 | determine whether the number is positive or negative 
-| 4 | 
+| 4 | used to calculate percentages
 | 5 | The mathematical operation
 | 6 | The numbers from 0 to 9
 | 7 | Make the number in decimal form
