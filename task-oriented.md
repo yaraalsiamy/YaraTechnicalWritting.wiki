@@ -46,3 +46,4 @@
 8. Turn numbers into percentages with the "%" button. Hit the "%" button to divide the number on your screen by 100, which turns it into a percentage. For example, if you want to know what 7 percent of 20 is, start by hitting "7" followed by "%" to get 0.07. Now, hit "x" then "20" to multiply the percentage—0.07—by 20, which gives you your answer: "1.4."[9]
 * To turn a percentage back into a number, multiply it by 100. In the last example, you hit "7" and "%" to get 0.07. Now, hit "x" and then "100" to multiply it by 100 and get the original number: "7."
 * You can also simply multiply the number by 0.x, replacing x for the desired percentage. For instance, to know what 15 percent of 40 is, multiply 40 by 0.15
+9. the percent key on a calculator can be an invaluable tool. When you wish to figure out what a specific percentage is of another number or a number equation, you can simplify this process by using the percent key on your calculator.
