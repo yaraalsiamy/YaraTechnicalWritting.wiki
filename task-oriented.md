@@ -7,9 +7,9 @@
 | 1 | the main screen
 | 2 | clear the display 
 | 3 | determine whether the number is positive or negative 
-| 4 | Make the number in decimal form
-| 5 |
-| 7 |
+| 4 | 
+| 5 | The mathematical operation
+| 7 | Make the number in decimal form
 
 1. Add numbers with the "+" key. Hit the "+" button between any 2 numbers to add them. For example, to add 5 to 10, press "5," "+," and then "10."[2]
 * Add additional numbers to a series. For example, press "+" and "5" to add to the sum of "5 + 10." When you need the final answer, press the "=" button to get the sum of "20."
