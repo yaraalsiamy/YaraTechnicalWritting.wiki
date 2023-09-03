@@ -9,6 +9,7 @@
 | 3 | determine whether the number is positive or negative 
 | 4 | 
 | 5 | The mathematical operation
+| 6 | The numbers from 0 to 9
 | 7 | Make the number in decimal form
 
 1. Add numbers with the "+" key. Hit the "+" button between any 2 numbers to add them. For example, to add 5 to 10, press "5," "+," and then "10."[2]
