@@ -1,5 +1,4 @@
-# functional  page
+# Table of of contest
+1.[functional page](#Functional-page)
 
-
-## Task oriented page
-https://github.com/yaraalsiamy/YaraTechnicalWritting.wiki.git
+2.[Task oriented](#Task-oriented)
