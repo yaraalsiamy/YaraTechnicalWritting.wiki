@@ -4,7 +4,7 @@ The right button describes the operation
 
 | num | Use case|
 --- | ---
-| 1 | the screen
+| 1 | the main screen
 | 2 | 
 | 3 | 
 | 4 |
