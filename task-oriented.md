@@ -5,9 +5,9 @@
 | num | Use case|
 --- | ---
 | 1 | the main screen
-| 2 | 
+| 2 | clear the display 
 | 3 | 
-| 4 |
+| 4 | Make the number in decimal form
 | 5 |
 | 7 |
 
