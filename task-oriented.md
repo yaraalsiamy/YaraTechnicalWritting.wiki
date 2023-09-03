@@ -6,7 +6,7 @@
 --- | ---
 | 1 | the main screen
 | 2 | clear the display 
-| 3 | 
+| 3 | determine whether the number is positive or negative 
 | 4 | Make the number in decimal form
 | 5 |
 | 7 |
