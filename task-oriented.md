@@ -49,3 +49,10 @@
 9. the percent key on a calculator can be an invaluable tool. When you wish to figure out what a specific percentage is of another number or a number equation, you can simplify this process by using the percent key on your calculator.
 
 [How to use calculator](https://www.youtube.com/watch?v=7xRTn8CrVHU)
+
+<div align="center">
+<a herf="https://www.youtube.com/watch?v=7xRTn8CrVHU">
+<img scr="https://img.youtube.com/vi/7xRTn8CrVHU/0.jpg"
+style="width:100%;">
+</a>
+</div>
