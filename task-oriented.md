@@ -50,9 +50,8 @@
 
 [How to use calculator](https://www.youtube.com/watch?v=7xRTn8CrVHU)
 
-<div align="center">
-<a herf="https://www.youtube.com/watch?v=7xRTn8CrVHU">
-<img scr="https://img.youtube.com/vi/7xRTn8CrVHU/0.jpg"
-style="width:100%;">
-</a>
+<div align="left">
+    <a herf="https://www.youtube.com/watch?v=7xRTn8CrVHU">
+      <img src="https://img.youtube.com/vi/7xRTn8CrVHU/0.jpg" style="width:100%;">
+    </a>
 </div>
